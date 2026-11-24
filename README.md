@@ -13,8 +13,8 @@ Konteks & Keputusan Arsitektur (Pertemuan 5) serta Karakteristik Arsitektur & At
 
 | No | Stambuk | Nama | Akun GitHub | Kode yang dikerjakan |
 |---|---|---|---|---|
-| 1 | | | @ | |
-| 2 | | | @ | |
+| 1 |13020240173 |Muhammad Teguh Adiguna Arif | @adidira | |
+| 2 |13020240182 |Ahmad Azhar Kurniawan | @Azhar0ahmad0 | |
 | 3 | | | @ | |
 | 4 | | | @ | |
 
