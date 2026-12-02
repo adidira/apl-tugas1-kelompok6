@@ -1,6 +1,6 @@
 # B5. Analisis Trade-off
 
-<!-- Penanggung jawab: [ISI nama] -->
+<!-- Penanggung jawab: Ahmad Azhar Kurniawan -->
 
 | Pasangan | Dampak | Yang didahulukan dan alasannya |
 | --- | --- | --- |
