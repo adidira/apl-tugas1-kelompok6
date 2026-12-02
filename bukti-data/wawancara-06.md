@@ -1,8 +1,8 @@
 # Ringkasan Wawancara 6
 
-- **Tanggal:** [ISI tanggal]
+- **Tanggal:** 12-02-2026
 - **Responden (peran saja):** dosen pengampu
-- **Pewawancara:** [ISI nama]
+- **Pewawancara:** Ahmad Azhar Kurniawan
 - **Layanan yang dibahas:** layanan nilai SIAKAD (input nilai, pengesahan, KHS, transkrip, sanggahan)
 
 ## Pertanyaan dan ringkasan jawaban
