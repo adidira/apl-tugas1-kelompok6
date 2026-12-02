@@ -1,6 +1,6 @@
 # BAB IV. Penutup
 
-<!-- Penanggung jawab: [ISI nama] -->
+<!-- Penanggung jawab: Ahmad Azhar Kurniawan -->
 
 ## 4.1 Kesimpulan
 
