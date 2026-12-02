@@ -1,6 +1,6 @@
 # BAB I. Pendahuluan
 
-<!-- Penanggung jawab: [ISI nama] -->
+<!-- Penanggung jawab: Ahmad Azhar Kurniawan -->
 <!-- Tanda [CEK] = asumsi yang harus dicocokkan dengan SIAKAD / wawancara. [ISI ...] = harus diisi data asli. Hapus komentar ini setelah selesai. -->
 
 Layanan nilai di SIAKAD UMI mengubah nilai yang diberikan dosen menjadi KHS dan transkrip yang sah bagi mahasiswa. Laporan ini menganalisis dan merancang arsitektur layanan tersebut (kelompok II-3, subsistem Academic Management).
