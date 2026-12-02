@@ -1,6 +1,6 @@
 # A1. Analisis Empat Konteks Arsitektur
 
-<!-- Penanggung jawab: [ISI nama] -->
+<!-- Penanggung jawab: Muhammad Teguh Adiguna Arif -->
 
 Empat konteks arsitektur mengikuti Bass dkk. [1]. Tiap baris menjelaskan kondisi layanan nilai pada konteks tersebut.
 
