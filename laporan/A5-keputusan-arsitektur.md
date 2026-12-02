@@ -1,6 +1,6 @@
 # A5. Keputusan Arsitektur dan ADR
 
-<!-- Penanggung jawab: [ISI nama] -->
+<!-- Penanggung jawab: Ahmad Azhar Kurniawan -->
 
 Keputusan dicatat dalam format ADR [3] dengan enam bagian. Keduanya menjawab ASR-1 dan ASR-2, dan berstatus Diusulkan (Proposed) karena belum ada pihak kampus yang menyetujuinya. ADR lengkap ada di folder `adr/`.
 
