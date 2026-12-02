@@ -7,8 +7,8 @@ Cara mengambil tautan: buka tab **Commits**, klik commit yang dimaksud, salin al
 | No | Stambuk | Nama | Kode yang dikerjakan | Uraian pekerjaan individu | Bukti kontribusi (tautan) | Keterangan (Selesai / Tunda / Gagal) |
 |---|---|---|---|---|---|---|
 | Ct. | 13020240000 | (Contoh) Ani | A2, A3 | Menyusun register 6 stakeholder dan peta power/interest; menulis batasan teknologi, bisnis, dan operasional | Riwayat berkas laporan/A2-stakeholder.md (tautan); commit "[A3] tambah batasan" (tautan) | Selesai |
-| 1 | | | | | | |
-| 2 | | | | | | |
+| 1 | 13020240173 | Muhammad Teguh Adiguna Arif | | | | |
+| 2 | 13020240182| | Ahmad Azhar Kurniawan | | | |
 | 3 | | | | | | |
 | 4 | | | | | | |
 | 5 | | | | | | |
