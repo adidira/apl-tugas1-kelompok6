@@ -3,7 +3,7 @@
 <!-- Salin berkas ini menjadi ADR-001-judul-singkat.md, ADR-002-... dan seterusnya. -->
 
 - **Status:** Diusulkan / Diterima / Digantikan oleh ADR-[nomor]
-- **Tanggal:** [DD-MM-2026]
+- **Tanggal:** [03-12-2026]
 - **Pengambil keputusan:** [nama anggota]
 
 ## Context
