@@ -1,6 +1,6 @@
 # A3. Batasan Sistem
 
-<!-- Penanggung jawab: [ISI nama] -->
+<!-- Penanggung jawab: Ahmad Azhar Kurniawan -->
 
 Batasan di bawah adalah hal yang sudah ditetapkan dan tidak bisa ditawar oleh perancang layanan nilai.
 
