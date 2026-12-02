@@ -9,9 +9,11 @@ Keputusan dicatat dalam format ADR [3] dengan enam bagian. Keduanya menjawab ASR
 | ADR-001 | Log audit perubahan nilai | ASR-1 | Diusulkan |
 | ADR-002 | Cache untuk tampilan KHS | ASR-2 | Diusulkan |
 
-**ADR-001, ringkasan.** Setiap penambahan, perubahan, dan pengesahan nilai dicatat (pelaku, waktu, nilai lama, nilai baru) ke log audit terpisah yang hanya dapat ditambah; koreksi setelah periode input ditutup mencantumkan rujukan berita acara perbaikan nilai. Untung: perubahan dapat ditelusuri dan sanggahan mudah dibuktikan. Rugi: penyimpanan bertambah dan ada sedikit waktu tambahan pada tiap perubahan.
+**ADR-001** 
+Setiap penambahan, perubahan, dan pengesahan nilai dicatat (pelaku, waktu, nilai lama, nilai baru) ke log audit terpisah yang hanya dapat ditambah; koreksi setelah periode input ditutup mencantumkan rujukan berita acara perbaikan nilai. Untung: perubahan dapat ditelusuri dan sanggahan mudah dibuktikan. Rugi: penyimpanan bertambah dan ada sedikit waktu tambahan pada tiap perubahan.
 
-**ADR-002, ringkasan.** Hasil tampilan KHS per mahasiswa dan semester disimpan di cache yang hanya dapat dibaca pemilik akun, dan entrinya dihapus setiap nilai berubah atau disahkan. Untung: halaman cepat saat lonjakan. Rugi: ada komponen tambahan, dan nilai lama dapat tampil bila cache terlambat diperbarui.
+**ADR-002** 
+Hasil tampilan KHS per mahasiswa dan semester disimpan di cache yang hanya dapat dibaca pemilik akun, dan entrinya dihapus setiap nilai berubah atau disahkan. Untung: halaman cepat saat lonjakan. Rugi: ada komponen tambahan, dan nilai lama dapat tampil bila cache terlambat diperbarui.
 
 ## Rencana komunikasi ADR
 
