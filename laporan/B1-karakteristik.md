@@ -1,6 +1,6 @@
 # B1. Identifikasi dan Klasifikasi Karakteristik
 
-<!-- Penanggung jawab: [ISI nama] -->
+<!-- Penanggung jawab: Ahmad Azhar Kurniawan -->
 
 Kategori (operasional, struktural, lintas sektor) mengikuti Richards dan Ford [2].
 
