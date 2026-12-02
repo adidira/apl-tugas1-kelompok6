@@ -2,7 +2,7 @@
 
 <!-- Penanggung jawab: Muhammad Teguh Adiguna Arif -->
 
-Stakeholder diidentifikasi dari lima kelompok [5] dan dinilai dengan model Mendelow [4]. Pengaruh dinilai dari kemampuan memengaruhi keputusan layanan, bukan dari jumlah orang. Penempatan ini adalah rekomendasi berdasarkan pengamatan dan wawancara mahasiswa (R1 sampai R5). Peran dosen, program studi, akademik fakultas, dan BAA dikonfirmasi oleh wawancara dosen (R6); peran tim IT kampus dan pengembang platform belum dikonfirmasi [CEK].
+Stakeholder diidentifikasi dari lima kelompok [5] dan dinilai dengan model Mendelow [4]. Pengaruh dinilai dari kemampuan memengaruhi keputusan layanan, bukan dari jumlah orang. Penempatan ini adalah rekomendasi berdasarkan pengamatan dan wawancara mahasiswa (R1 sampai R5). Peran dosen, program studi, akademik fakultas, dan BAA dikonfirmasi oleh wawancara dosen (R6); peran tim IT kampus dan pengembang platform belum dikonfirmasi.
 
 | Stakeholder | Kelompok | Kebutuhan utama dan ekspektasi kualitas | Prioritas | Power / interest | Strategi |
 | --- | --- | --- | --- | --- | --- |
