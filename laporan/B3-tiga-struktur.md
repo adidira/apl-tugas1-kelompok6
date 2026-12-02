@@ -1,6 +1,6 @@
 # B3. Tiga Struktur Desain
 
-<!-- Penanggung jawab: [ISI nama] -->
+<!-- Penanggung jawab: Ahmad Azhar Kurniawan -->
 
 Tiga diagram berikut menggambarkan layanan nilai yang sama [1]. Struktur modul menunjukkan pembagian kode, struktur komponen dan konektor (C&C) menunjukkan elemen yang berjalan, dan struktur alokasi menunjukkan tempat berjalan dan pelaksananya. Nama elemen dibuat sama pada ketiganya.
 
