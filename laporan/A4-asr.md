@@ -1,6 +1,6 @@
 # A4. Kebutuhan Signifikan (ASR)
 
-<!-- Penanggung jawab: [ISI nama] -->
+<!-- Penanggung jawab: Ahmad Azhar Kurniawan -->
 
 | ASR | Kebutuhan | Mengapa sangat memengaruhi arsitektur |
 | --- | --- | --- |
