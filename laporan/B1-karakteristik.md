@@ -19,7 +19,7 @@ Kategori (operasional, struktural, lintas sektor) mengikuti Richards dan Ford [2
 **Tiga karakteristik pendorong: keamanan, keandalan, dan kinerja.** Ketiganya diuji dengan tiga ciri karakteristik arsitektur [2]: (1) menentukan pertimbangan desain di luar urusan domain, (2) memengaruhi struktur desain, dan (3) penting bagi keberhasilan layanan.
 
 - **Keamanan:** bukan fitur nilai itu sendiri; membentuk pemeriksaan hak akses dan log terpisah; dan kebocoran nilai membuat layanan tidak dipercaya.
-- **Keandalan:** bukan fitur nilai itu sendiri; membentuk modul hitung IP/IPK yang terpusat dan alur pengesahan; dan nilai yang salah membatalkan tujuan layanan.
+- **Keandalan:** bukan fitur nilai itu sendiri; membentuk modul hitung IP/IPK yang terpusat dan alur pengesahan; dan nilai yang salah membatalkan tujuan layanan
 - **Kinerja:** bukan fitur nilai itu sendiri; membentuk cache dan pemisahan jalur baca; dan halaman yang tidak terbuka saat nilai terbit membuat layanan gagal pada saat paling dibutuhkan.
 
 Karakteristik lain dianggap pendukung karena strukturnya sudah tertutup oleh ketiganya (misalnya ketersediaan oleh cache dan skalabilitas oleh pemisahan jalur baca) atau tidak menentukan bentuk utama sistem.
