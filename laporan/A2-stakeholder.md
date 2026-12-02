@@ -1,6 +1,6 @@
 # A2. Stakeholder dan Peta Power/Interest
 
-<!-- Penanggung jawab: [ISI nama] -->
+<!-- Penanggung jawab: Muhammad Teguh Adiguna Arif -->
 
 Stakeholder diidentifikasi dari lima kelompok [5] dan dinilai dengan model Mendelow [4]. Pengaruh dinilai dari kemampuan memengaruhi keputusan layanan, bukan dari jumlah orang. Penempatan ini adalah rekomendasi berdasarkan pengamatan dan wawancara mahasiswa (R1 sampai R5). Peran dosen, program studi, akademik fakultas, dan BAA dikonfirmasi oleh wawancara dosen (R6); peran tim IT kampus dan pengembang platform belum dikonfirmasi [CEK].
 
@@ -8,10 +8,10 @@ Stakeholder diidentifikasi dari lima kelompok [5] dan dinilai dengan model Mende
 | --- | --- | --- | --- | --- | --- |
 | Mahasiswa | Pengguna akhir | Melihat KHS dan transkrip yang benar, cepat dibuka, dan mudah dipahami; bisa menyanggah nilai yang keliru | Tinggi | Rendah / tinggi | Keep informed |
 | Dosen pengampu | Pengguna akhir | Menginput nilai per mata kuliah dan kelas sesuai bobot RPS, mengoreksi nilai saat periode input terbuka, dan menjadi pintu pertama sanggahan mahasiswa (R6); perubahan tercatat | Tinggi | Rendah / tinggi | Keep informed |
-| Pengembang platform SIAKAD (kaki halaman: Boegis Media) **[CEK]** | Tim pengembang | Perubahan terkendali, kompatibel dengan platform, perawatan mudah | Sedang | Tinggi / rendah | Keep satisfied |
-| Tim IT kampus (PDTI) **[CEK]** | Tim operasional | Sistem stabil saat nilai terbit, mudah dipantau, jejak audit jelas | Tinggi | Tinggi / tinggi | Manage closely |
+| Pengembang platform SIAKAD (kaki halaman: Boegis Media) | Tim pengembang | Perubahan terkendali, kompatibel dengan platform, perawatan mudah | Sedang | Tinggi / rendah | Keep satisfied |
+| Tim IT kampus (PDTI) | Tim operasional | Sistem stabil saat nilai terbit, mudah dipantau, jejak audit jelas | Tinggi | Tinggi / tinggi | Manage closely |
 | Program studi, akademik fakultas, dan BAA | Manajer bisnis | Mengawasi dan memvalidasi nilai, menerima berita acara perbaikan nilai, nilai akurat dan sah, terbit sesuai kalender akademik | Tinggi | Tinggi / tinggi | Manage closely |
-| PDDikti (pelaporan nilai) **[CEK]** | Pihak eksternal | Data nilai konsisten dan sesuai format pelaporan | Sedang | Tinggi / rendah | Keep satisfied |
+| PDDikti (pelaporan nilai) | Pihak eksternal | Data nilai konsisten dan sesuai format pelaporan | Sedang | Tinggi / rendah | Keep satisfied |
 | Lembaga akreditasi dan auditor mutu | Pihak eksternal | Data nilai dapat ditelusuri dan diaudit | Rendah | Rendah / rendah | Monitor |
 
 ![Gambar 1. Peta power/interest stakeholder layanan nilai](../diagram/A2-peta-power-interest.png)
