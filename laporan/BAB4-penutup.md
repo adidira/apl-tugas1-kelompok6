@@ -4,7 +4,7 @@
 
 ## 4.1 Kesimpulan
 
-Layanan nilai SIAKAD UMI paling dipengaruhi tiga karakteristik: keamanan, keandalan, dan kinerja. Keamanan dijawab dengan pemeriksaan hak akses dan log audit (ADR-001), kinerja dengan cache KHS (ADR-002), dan keandalan dengan modul hitung IP dan IPK yang terpusat serta alur pengesahan. Dua pasang trade-off (keamanan dan kinerja, keandalan dan kinerja) diputuskan dengan mendahulukan keamanan dan keandalan pada jalur tulis dan data yang ditampilkan.
+Layanan nilai SIAKAD UMI paling dipengaruhi tiga karakteristik: keamanan, keandalan, dan kinerja. Keamanan dijawab dengan pemeriksaan hak akses dan log audit (ADR-001), kinerja dengan cache KHS (ADR-002), dan keandalan dengan modul hitung IP dan IPK yang terpusat serta alur pengesahan. Dua pasang trade-off (keamanan dan kinerja, keandalan dan kinerja) diputuskan dengan mendahulukan keamanan dan keandalan pada jalur tulis dan data yang ditampilkan
 
 ## 4.2 Saran
 
