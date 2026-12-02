@@ -1,6 +1,6 @@
 # B2. Atribut Kualitas yang Terukur
 
-<!-- Penanggung jawab: [ISI nama] -->
+<!-- Penanggung jawab: Ahmad Azhar Kurniawan -->
 
 Pengujian dilakukan pada lingkungan uji dari sistem yang dirancang, bukan pada SIAKAD kampus yang sebenarnya.
 
