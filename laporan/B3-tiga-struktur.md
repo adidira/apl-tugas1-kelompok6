@@ -14,4 +14,4 @@ Tiga diagram berikut menggambarkan layanan nilai yang sama [1]. Struktur modul m
 
 ![Gambar 4. Struktur alokasi](../diagram/B3-struktur-alokasi.png)
 
-**Gambar 4. Struktur alokasi.** Browser berjalan di perangkat pengguna, server aplikasi bersama cache dan layanan login di server aplikasi kampus, serta basis data dan log audit di server data kampus. Penugasan modul dan server adalah usulan **[CEK dengan tim IT kampus]**.
+**Gambar 4. Struktur alokasi.** Browser berjalan di perangkat pengguna, server aplikasi bersama cache dan layanan login di server aplikasi kampus, serta basis data dan log audit di server data kampus. Penugasan modul dan server adalah usulan.
