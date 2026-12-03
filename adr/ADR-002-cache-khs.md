@@ -2,7 +2,7 @@
 
 - **Status:** Diusulkan
 - **Tanggal:** 01-12-2026
-- **Pengambil keputusan:** [ISI nama]
+- **Pengambil keputusan:** Muhammad Teguh Adiguna Arif
 
 ## Context
 Saat nilai terbit, banyak mahasiswa membuka KHS bersamaan. Pembacaan langsung ke basis data akademik membuat halaman lambat (ASR-2 pada A4). Empat dari lima mahasiswa yang diwawancarai (R1, R3, R4, R5) pernah mengalami SIAKAD lambat atau error.
