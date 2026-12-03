@@ -2,7 +2,7 @@
 
 - **Status:** Diusulkan
 - **Tanggal:** 01-12-2026
-- **Pengambil keputusan:** [ISI nama]
+- **Pengambil keputusan:** Ahmad Azhar Kurniawan
 
 ## Context
 Nilai bersifat sensitif dan dapat disanggah mahasiswa. Program studi, akademik fakultas, BAA, dan auditor membutuhkan bukti siapa mengubah apa dan kapan (ASR-1 pada A4); R6 menyebut koreksi setelah periode input ditutup harus lewat berita acara perbaikan nilai. Tanpa jejak, sanggahan sulit diselesaikan.
