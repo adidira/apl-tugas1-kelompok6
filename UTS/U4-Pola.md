@@ -1,6 +1,6 @@
 # U4 – Pola
 
-Gaya arsitektur yang dipakai adalah **Microservices** [2]. Di dalamnya diterapkan tiga pola dari kategori yang berbeda.
+Gaya arsitektur yang dipakai adalah **Microservices** [2]. Di dalamnya diterapkan tiga pola dari kategori yang berbeda
 
 | Pola | Kategori | Alasan pada layanan ini | Kelebihan | Kekurangan |
 | --- | --- | --- | --- | --- |
