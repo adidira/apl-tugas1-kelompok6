@@ -1,6 +1,6 @@
 # U6 – Evaluasi
 
-Alternatif B (Microservices + antrean + cache + autoscaling) mendapat skor 4,00 dari 5 dan dipilih. Di atas kertas rancangan ini mengatasi masalah utama, dengan dua risiko yang harus dikendalikan.
+Alternatif B (Microservices + antrean + cache + autoscaling) mendapat skor 4,00 dari 5 dan dipilih. Di atas kertas rancangan ini mengatasi masalah utama, dengan dua risiko yang harus dikendalikan
 
 ## 6.1 Pohon Utilitas Mini
 
