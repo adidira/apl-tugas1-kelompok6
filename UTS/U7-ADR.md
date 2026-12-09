@@ -12,7 +12,7 @@ Format mengikuti Nygard [1]: Title, Status, Context, Decision, Consequences.
 ## ADR-002: Cache-Aside untuk katalog, jadwal, dan sisa kuota
 
 - **Status**: Diterima ([isi tanggal keputusan])
-- **Context**: Selama periode KRS, daftar mata kuliah dibaca ribuan kali per menit tetapi jarang berubah (skenario S1).
+- **Context**: Selama periode KRS, daftar mata kuliah dibaca ribuan kali per menit tetapi jarang berubah (skenario S1)
 - **Decision**: Course Catalog Service memakai pola Cache-Aside dengan TTL 30 detik. Kuota final tidak diambil dari cache, melainkan dicek KRS Worker ke KRS DB.
 - **Consequences**: Beban database turun dan p95 tampil daftar mata kuliah dapat dijaga ≤ 2 detik. Sisa kuota yang tampil bisa terlambat hingga 30 detik (Risiko 2 di U6). TTL menjadi sensitivity point yang perlu ditinjau setelah uji beban.
 
