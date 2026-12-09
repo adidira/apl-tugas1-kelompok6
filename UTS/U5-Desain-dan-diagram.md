@@ -1,6 +1,6 @@
 # U5 – Desain dan Diagram
 
-Ketiga diagram memakai nama komponen yang sama dengan U3, U4, U6, dan U7. Diagram ditulis dengan Mermaid sehingga langsung tampil di GitHub.
+Ketiga diagram memakai nama komponen yang sama dengan U3, U4, U6, dan U7. Diagram ditulis dengan Mermaid sehingga langsung tampil di GitHub
 
 ## 5.1 Diagram Konteks
 
